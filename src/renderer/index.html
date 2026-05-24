@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <!--
+      CSP: a Claude NÃO é chamada aqui (roda no processo principal).
+      Liberado só o necessário: HMR do Vite (dev), Deepgram (WSS) e ElevenLabs (HTTPS).
+      Endurecer ainda mais ao empacotar (fase futura).
+    -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; media-src 'self' blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval'; connect-src 'self' ws: wss://api.deepgram.com https://api.elevenlabs.io"
+    />
+    <title>Zyon Copilot</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
